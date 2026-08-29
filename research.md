@@ -18,7 +18,7 @@ My research applies **advanced econometric methods and causal machine learning**
 
 <div style="margin: 20px 0;">
 <div style="margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid #f0f0f0;">
-<strong>Mehare, A.</strong>, <strong>Hundie, S.K.</strong> & <strong>Abdisa, L.T.</strong> (2026). The effect of food price volatility on under‑5 child mortality in Ethiopia. <em>Agriculture & Food Security</em>, <em>15</em>, 36.<br>
+Mehare, A., <strong>Hundie, S.K.</strong> & Abdisa, L.T. (2026). The effect of food price volatility on under‑5 child mortality in Ethiopia. <em>Agriculture & Food Security</em>, <em>15</em>, 36.<br>
 <a href="https://doi.org/10.1186/s40066-026-00621-z" target="_blank">https://doi.org/10.1186/s40066-026-00621-z</a>
 </div>
   <div style="margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid #f0f0f0;">
