@@ -4,15 +4,53 @@ title: About
 permalink: /about
 ---
 
-# About Me
+# Shemelis Kebede Hundie
 
-## Professional Background
+**PhD Student in Regional Development · Applied Econometrician · Computational Social Scientist**  
+*University of Pécs, Hungary | Quantitative Policy Research & Reproducible Data Science*
 
-I am a PhD student, academic, and researcher specializing in regional policy, economics, and digital ecosystem benchmarking. With over a decade of experience in academia and consulting, I bring advanced expertise in quantitative analysis using **Stata, EViews, Gretl, Matlab, R, SPSS, and Python**.
+---
 
-At the Ethiopian Public Service University, I have been a lecturer for more than nine years, designing and delivering evidence-based courses that help students and professionals reach their academic and career goals. My focus is on leveraging statistical data analysis and methodological rigor to support data-driven decision-making and impactful policy research.
+## Executive Summary
 
-My dedication to fostering knowledge, methodological transparency, and practical learning underscores my commitment to professional growth and meaningful contributions within both academic and consultancy spaces.
+I am an applied economist and quantitative researcher specializing in **sustainability economics, regional policy, causal inference, and computational network and text analysis**. With over a decade of experience spanning academia and policy consulting, I build transparent, end-to-end empirical workflows—from automated data harvesting and econometric identification to network modeling and publication-ready visualization.
+
+My research bridges classical econometrics with modern machine learning and complex systems methods to address policy-relevant questions across emerging and European economies. Every project is grounded in **methodological rigor, out-of-sample validation, and open replication standards**.
+
+---
+
+## Core Research Pillars
+
+- **Corporate Sustainability & ESG Analytics** — Examining ESG disclosure versus controversy dynamics, greenwashing discourse, and sovereign ESG spatial spillovers using dynamic topic modeling, multiplex networks, and spatial econometrics.
+- **Environmental & Energy Economics** — Investigating nonlinear growth–emissions dynamics, globalization, and resource management using threshold, Fourier, and nonlinear ARDL frameworks.
+- **Development & Policy Evaluation** — Quantifying the welfare impacts of food price volatility, financial inclusion, and digital ecosystems through quasi-experimental designs and multilevel modeling.
+
+---
+
+## Methodological & Technical Toolkit
+
+| Domain | Core Methods & Tools |
+| :--- | :--- |
+| **Programming & Analytics** | Python (`bertopic`, `sentence-transformers`, `dowhy`, `pybliometrics`, `networkx`, `seaborn`), R (`ggplot2`), Stata, MATLAB, EViews, Gretl, SPSS |
+| **Causal Inference & Impact Evaluation** | Double/Debiased Machine Learning (DML / DML-IV), Two-Stage Residual Inclusion (2SRI), DoWhy, DirectLiNGAM, Causal Forests, DiD, IV, PSM, Synthetic Control |
+| **Econometrics & Spatial Modeling** | Spatial Durbin Models (SDM), Nonlinear & Threshold ARDL, Fourier ARDL, Cointegration, Multilevel Mixed-Effects, Panel Data, Granger Causality (FDR-corrected) |
+| **Complex Networks & Dynamics** | Dynamic Time Warping (DTW), Symmetrized & Mutual *k*-NN Graphs, Multiplex Networks, Louvain & Consensus Clustering, Centrality Measures (Degree, Betweenness, Eigenvector, PageRank, Supra-Eigenvector), Modularity Optimization, Jaccard Edge Overlap, QAP Permutation Tests, Degree-Preserving Null Models, Bootstrap CIs |
+| **NLP & Machine Learning** | LLM-BERTopic, BERTrend, Sentiment Analysis, Random Forests, Gradient Boosting, Neural Networks, SHAP Interpretability |
+| **Field & Survey Methods** | KoboToolbox, ODK, Questionnaire Design, Sampling Strategies |
+
+---
+
+## Selected Academic & Professional Experience
+
+- **PhD Student in Regional Development** — Doctoral School of Regional Policy and Economics, Faculty of Business and Economics, University of Pécs, Hungary.
+- **Lecturer in Economics** *(9+ years)* — Ethiopian Public Service University. Designed and delivered undergraduate and graduate courses emphasizing hands-on quantitative application and evidence-based policy analysis:
+  - Econometrics
+  - Research Methods with Software Applications
+  - Microeconomics & Macroeconomics
+  - Labour Economics
+  - International Economics
+- **Peer Reviewer** — International journals including *Journal of Cleaner Production*, *Local Economy*, *PLOS ONE*, and *Applied Economics Letters*.
+- **Quantitative Consultant & Graduate Mentor** — Advising policy research initiatives and mentoring graduate students in applied econometrics and reproducible research workflows.
 
 ---
 
@@ -22,38 +60,6 @@ My dedication to fostering knowledge, methodological transparency, and practical
 
 ---
 
-## Methodological Expertise
+## Open Science & Reproducibility
 
-| Category | Tools & Methods |
-|----------|-----------------|
-| **Statistical Software** | Stata, EViews, Gretl, Matlab, R, SPSS, Python |
-| **Causal Machine Learning** | Double Machine Learning (DML), DoWhy, DirectLiNGAM, Causal Forests |
-| **Econometric Methods** | ARDL, Cointegration, Panel Data Analysis, Non-linear Models, Threshold Regression, Granger Causality |
- |**Social Network Analysis** | Dynamic Time Warping (DTW), Symmetrized and Mutual k‑Nearest Neighbour (k‑NN) Graphs, Multiplex Networks, Community Detection (Louvain), Consensus Clustering, Centrality Measures (Degree, Betweenness, Eigenvector, PageRank), Modularity Optimisation, Jaccard Edge Overlap, QAP Permutation Tests, Degree‑Preserving Null Models, Bootstrap Confidence Intervals |
-| **Machine Learning** | Supervised and unsupervised learning, Random Forests, Gradient Boosting, Neural Networks |
-| **Text Mining & Topic Modeling** | LLM-BERTopic, BERTrend, NLP, sentiment analysis, computational text analysis |
-| **Survey Design & Digital Data Collection** | KoboToolbox, ODK, questionnaire design, sampling strategies |
-| **Impact Evaluation** | Difference-in-Differences, Propensity Score Matching, Instrumental Variables, Synthetic Control Method |
-
----
-
-## Teaching
-
-I have taught a range of courses at the undergraduate and graduate levels, including:
-
-- **Labour Economics**
-- **Microeconomics**
-- **Macroeconomics**
-- **Research Methods with Software Applications**
-- **Econometrics**
-- **International Economics**
-
-My teaching approach emphasizes practical application, data-driven analysis, and methodological rigor, equipping students with the skills needed for evidence-based policy analysis and academic research.
-
----
-
-## Professional Service
-
-- Peer reviewer for international journals in environmental economics, development economics, and energy policy
-- Consultant for policy research and data analysis projects
-- Mentor for graduate students in quantitative research methods
+I maintain documented **Stata** and **Python** replication workflows for all empirical manuscripts on my [Code & Reproducibility](/code) page.
