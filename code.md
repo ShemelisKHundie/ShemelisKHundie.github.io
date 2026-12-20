@@ -10,8 +10,9 @@ This page documents all Stata and Python scripts used in my research, with clear
 ---
 
 ## 📘 Stata Workflows
+
 ### **Paper**
-1. Hundie, S. K., & Csapi, V. (2026). *Nonlinear effects of economic growth on environmental sustainability in Hungary: the roles of globalization and energy imports.*Energy, Ecology and Environment, 1–26. https://doi.org/10.1007/s40974-026-00409-8
+1. Hundie, S. K., & Csapi, V. (2026). *Nonlinear effects of economic growth on environmental sustainability in Hungary: the roles of globalization and energy imports.* Energy, Ecology and Environment, 1–26. https://doi.org/10.1007/s40974-026-00409-8
 ### **Data**
 [final_dataframe.csv](data/final_dataframe.csv)
 
@@ -41,7 +42,19 @@ Runs spatial lag, spatial error, and SDM models using spatial weight matrices. I
 
 ## 🐍 Python Workflows
 
-### 4. Topic Modeling (NLP)  
+### 4. ESG Disclosure & Controversy Network Analysis (DTW & Multiplex Networks)  
+**Paper:** Hundie, S. K., & Csapi, V. (2026). *Structural decoupling in corporate ESG disclosure and controversy networks: evidence from South African listed firms.* (Working paper / Under review)  
+**Data:** [`esg_full_balanced.csv`](data/esg_full_balanced.csv)  
+**Code:**  
+- [`layered_analysis.py`](code/python/layered_analysis.py) — Constructs size-adjusted, exponentially decayed controversy and disclosure trajectories; runs bootstrap-stability hyperparameter selection (`w`, half-life, `k`); builds mutual *k*-NN multiplex layers, QAP overlap tests, participation coefficients, supra-eigenvector centrality, sensitivity grids, SI contagion simulations, and the Table 1 configuration-model null audit.  
+- [`external_validation.py`](code/python/external_validation.py) — Builds static and annual *k*-NN talk/walk networks, computes modularity bootstrap CIs, consensus Louvain partitions, centrality metrics, Granger causality networks (FDR-corrected), dynamic community stability/transitions, and two-way fixed-effects panel regressions (including the restricted-subsample volatility diagnostic).  
+
+**Description:**  
+End-to-end Python pipeline comparing longitudinal ESG disclosure ("talk") and controversy ("walk") trajectories for 70 non-financial Johannesburg Stock Exchange-listed firms (2013–2024) using Dynamic Time Warping (DTW), *k*-nearest-neighbor graphs, and external validation via panel fixed-effects models.
+
+---
+
+### 5. Topic Modeling (NLP)  
 **Paper:** *Text-Based ESG Disclosure Analysis*  
 **Code:** [`esg_topic_modeling.ipynb`](code/python/esg_topic_modeling.ipynb)  
 **Description:**  
@@ -49,7 +62,7 @@ Python notebook performing preprocessing, TF–IDF, LDA topic modeling, coherenc
 
 ---
 
-### 5. Dynamic Simulations  
+### 6. Dynamic Simulations  
 **Paper:** *Energy–Environment–Economy Dynamic Interaction Model*  
 **Code:** [`dynamic_simulation.py`](code/python/dynamic_simulation.py)  
 **Description:**  
@@ -57,7 +70,7 @@ Simulates nonlinear interactions between energy consumption, emissions, and econ
 
 ---
 
-### 6. Machine Learning for ESG Prediction  
+### 7. Machine Learning for ESG Prediction  
 **Paper:** *Predicting ESG Scores Using Financial and Textual Data*  
 **Code:** [`esg_ml_pipeline.ipynb`](code/python/esg_ml_pipeline.ipynb)  
 **Description:**  
